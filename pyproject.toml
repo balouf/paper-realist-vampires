@@ -1,0 +1,31 @@
+# The environment of the companion notebook: uv.lock pins every version.
+# Not a package: no build system.
+[project]
+name = "paper-realist-vampires"
+version = "0"
+description = "Environment of the companion notebook of Realist Vampire(s) Seeking Consenting Suicidal Person(s)"
+# The notebook was run with Python 3.13.
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    # The version the paper cites.
+    "stochastic-matching==0.4.0",
+    "numpy",
+    "matplotlib",
+    "multiprocess",
+    # Blood type distribution, read from Wikipedia.
+    "requests",
+    "beautifulsoup4",
+    "fake-useragent",
+    # Export of the two plots of the paper.
+    "matplot2tikz",
+    # Progress bars of the simulations.
+    "ipywidgets",
+]
+
+[dependency-groups]
+# To open and run the notebook: `uv run jupyter lab`.
+dev = ["jupyterlab"]
+
+[tool.uv]
+# The notebook was run on 2026-07-20: the lock takes the versions of that day.
+exclude-newer = "2026-07-21T00:00:00Z"

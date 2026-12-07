@@ -1,0 +1,17 @@
+# build outputs
+*.pdf
+*.html
+deps.json
+
+# paper-helper build and publish
+_build/
+.publish/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# editors and OS
+.DS_Store
+Thumbs.db

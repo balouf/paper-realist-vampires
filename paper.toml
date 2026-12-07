@@ -1,0 +1,41 @@
+# Manifest of the paper, read by paper-helper
+# (https://github.com/balouf/paper-helper, examples/paper.toml documents every key).
+schema = 1
+
+[paper]
+slug = "vampires"
+title = "Realist Vampire(s) Seeking Consenting Suicidal Person(s)"
+short-title = "Realist Vampires"
+authors = [{ name = "Fabien Mathieu", orcid = "0000-0003-1362-0359" }]
+year = 2026
+
+[ids]
+hal = "hal-05702926"
+
+# The documentation of the package the paper relies on mounts the paper: the
+# mini-site of this repository declares that copy as the canonical one.
+[hub]
+canonical = "https://balouf.github.io/stochastic_matching/papers/vampires/"
+
+[typst]
+version = "0.15.1"
+# New Computer Modern Sans, for the LIPIcs layout of the PDF.
+font-paths = ["fonts"]
+layer = "web"
+
+[[pdf]]
+entry = "report.typ"
+name = "report.pdf"
+
+[web]
+entry = "web.typ"
+check = "strict"
+
+# Each simulation of the notebook processes 10^9 arrivals: its outputs are the
+# ones the author stored.
+[[notebooks]]
+path = "notebooks/realist_vampires.ipynb"
+execute = "stored"
+
+[stamp]
+package = "stochastic-matching"
