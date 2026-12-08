@@ -5,7 +5,7 @@
 #import "@preview/glossy:0.9.1": init-glossary
 #import "lipics_template.typ": para-lipics
 #import "template.typ": content-rules, pdf-rules
-#import "meta.typ": title, authors, abstract, keywords, ccs-desc, acronyms
+#import "meta.typ": title, title-running, authors, abstract, keywords, ccs-desc, acronyms
 
 #set document(title: title, author: authors.map(a => a.name), keywords: keywords)
 
@@ -26,6 +26,7 @@
 #show: content-rules
 #show: para-lipics.with(
   title: title,
+  title-running: title-running,
   authors: lipics-authors,
   author-running: author-running,
   abstract: abstract,

@@ -799,6 +799,12 @@ We have examined the delicate balance between vampiric etiquette and haematic co
 
 #bibliography("vampire.bib", style: "unsrturl.csl")
 
+#context if target() == "paged" [
+  #v(.5cm)
+  #line(length: 5cm)
+  #v(.5cm)
+]
+
 #heading(numbering: none)[Appendix]
 
 #proof(of: [@thm:instable])[

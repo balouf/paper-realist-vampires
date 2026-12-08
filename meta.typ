@@ -1,7 +1,8 @@
 //! Front matter of "Realist Vampire(s) Seeking Consenting Suicidal Person(s)",
 //! extended version (hal-05702926), read by report.typ and web.typ.
 
-#let title = "Realist Vampire(s) Seeking Consenting Suicidal Person(s)"
+#let title = [Realist Vampire(s) Seeking\ Consenting Suicidal Person(s)]
+#let title-running = [Realist Vampire(s) Seeking Consenting Suicidal Person(s)]
 
 #let inst-swapcard = (
   name: "Swapcard Lab",
