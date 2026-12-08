@@ -1,14 +1,24 @@
 //! lipics_template.typ: LIPIcs layout for a report (not for Dagstuhl proceedings).
-//! Vendored copy of para-lipics 0.1.3, https://typst.app/universe/package/para-lipics/
+//! Source: https://github.com/balouf/paper-helper (the LIPIcs kit, MIT)
+//! Version 1.0.0 (2026-12-08), checked with Typst 0.15.1.
+//! Vendored copy: keep it unmodified and list local patches below. The same
+//! kit serves several papers: a change belongs to all of them, in paper-helper
+//! (`paper-helper sync --lipics` refreshes a copy).
+//!   Local patches: none.
+//!
+//! It is para-lipics 0.1.3, https://typst.app/universe/package/para-lipics/
 //! (MIT, Copyright (c) 2025 Nicolas M, Timothé A), a community reproduction of
-//! lipics-v2021.cls, with the local patches listed below. The same copy serves
-//! several papers: a change belongs to all of them, not to one.
+//! lipics-v2021.cls, with the changes listed below.
 //!
-//! Files it reads: assets/*.svg (from the same package) and the fonts
-//! New Computer Modern Sans (fonts/, see fonts/README.md): compile with
-//! `--font-path fonts`.
+//! The kit ships with it: fonts/ (New Computer Modern Sans, see
+//! fonts/README.md: compile with `--font-path fonts`), assets/ (the icons of
+//! the author line, see assets/README.md) and two bibliography styles,
+//! plainurl.csl (references in alphabetical order) and unsrturl.csl (in order
+//! of first citation). It does not ship assets/cc-by.svg and
+//! assets/lipics-logo-bw.svg, which only the footer of proceedings reads: call
+//! `para-lipics` with `hide-lipics: true`.
 //!
-//! Local patches:
+//! Changes from para-lipics 0.1.3:
 //!   1. explicit `doi:` parameter: the line "Digital Object Identifier" only
 //!      shows when a DOI is given (upstream always makes a Dagstuhl DOI from
 //!      the event-* parameters);
