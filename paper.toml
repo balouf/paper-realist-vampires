@@ -11,6 +11,8 @@ year = 2026
 
 [ids]
 hal = "hal-05702926"
+# The HAL deposit is the author's version, extended, of the SAGT 2026 paper.
+doi = "10.1007/978-3-032-38782-0_18"
 
 # The documentation of the package the paper relies on mounts the paper: the
 # mini-site of this repository declares that copy as the canonical one.

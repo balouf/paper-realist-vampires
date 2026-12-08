@@ -3,7 +3,9 @@
 Sources of the extended version of the paper
 ([hal-05702926](https://hal.science/hal-05702926)), by Fabien Mathieu, and of its
 companion notebook. A preliminary version appeared in the proceedings of SAGT 2026
-(Springer LNCS); its text is not kept here.
+(Springer LNCS,
+[doi:10.1007/978-3-032-38782-0_18](https://doi.org/10.1007/978-3-032-38782-0_18)); its
+text is not kept here.
 
 - **Read the paper**: [web edition, PDF and notebook](https://balouf.github.io/stochastic_matching/papers/vampires/)
   in the documentation of [stochastic_matching](https://github.com/balouf/stochastic_matching),
