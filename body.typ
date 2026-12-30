@@ -115,7 +115,7 @@ Second, we propose two strategies that recover stability. The first introduces u
 
 Third, in @sec:discussion, we translate our results to real-life @KEP: humans correspond to deceased donors, $k$-filtering to bounded wait-list mortality. We discuss the algorithmic similarities, the ethical specificities, and the implicit valuation of patient outcomes that any reward-maximising policy carries.
 
-All results are grounded in theory and supported by extensive simulations#footnote[Approval for large-scale clinical trials was unfortunately not granted.], available in an accompanying notebook. This is the extended version#footnote[A preliminary version appeared in the Proceedings of the 19th International Symposium on Algorithmic Game Theory (SAGT 2026), Springer LNCS.]: it includes the full proof of @thm:instable in the appendix and the marker-count derivations.
+All results are grounded in theory and supported by extensive simulations#footnote[Approval for large-scale clinical trials was unfortunately not granted.], available in an accompanying notebook. This is the extended version#footnote[A preliminary version appeared in the Proceedings of the 19th International Symposium on Algorithmic Game Theory (SAGT 2026), Springer LNCS, #link("https://doi.org/10.1007/978-3-032-38782-0_18")[doi:10.1007/978-3-032-38782-0\_18].]: it includes the full proof of @thm:instable in the appendix and the marker-count derivations.
 
 == Roadmap
 

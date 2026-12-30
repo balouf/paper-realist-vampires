@@ -16,6 +16,7 @@ text is not kept here.
   its [release](https://github.com/balouf/paper-realist-vampires/releases) carries the PDF,
   a bundle of the pages and their SHA-256 sums. The tags start at `v2`: version 1
   of the deposit is the same text in the LNCS layout, made before this repository.
+  `v3` updates the companion notebook; the HAL deposit stays at version 2.
 
 ## Build the paper
 

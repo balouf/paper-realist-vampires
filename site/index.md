@@ -1,6 +1,6 @@
 # Realist Vampire(s) Seeking Consenting Suicidal Person(s)
 
-*Realist Vampire(s) Seeking Consenting Suicidal Person(s)*, by Fabien Mathieu. Extended version, 2026, [hal-05702926](https://hal.science/hal-05702926). A preliminary version appeared in the proceedings of the 19th International Symposium on Algorithmic Game Theory (SAGT 2026), Springer LNCS.
+*Realist Vampire(s) Seeking Consenting Suicidal Person(s)*, by Fabien Mathieu. Extended version, 2026, [hal-05702926](https://hal.science/hal-05702926). A preliminary version appeared in the proceedings of the 19th International Symposium on Algorithmic Game Theory (SAGT 2026), Springer LNCS, [doi:10.1007/978-3-032-38782-0_18](https://doi.org/10.1007/978-3-032-38782-0_18).
 
 - <a href="report.pdf">PDF</a>, in the LIPIcs layout. The first version of the HAL deposit, [hal-05702926v1](https://hal.science/hal-05702926v1), has the same text in the LNCS layout.
 - {doc}`Web edition <report>`: the full text, appendix included, with links between statements, equations and references.

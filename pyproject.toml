@@ -15,7 +15,6 @@ dependencies = [
     # Blood type distribution, read from Wikipedia.
     "requests",
     "beautifulsoup4",
-    "fake-useragent",
     # Export of the two plots of the paper.
     "matplot2tikz",
     # Progress bars of the simulations.
